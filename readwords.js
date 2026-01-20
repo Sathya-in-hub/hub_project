@@ -1,0 +1,13 @@
+var censor = require("censorify");
+var datamodel="Hii";
+console.log(censor.getCensoredWords());
+console.log(censor.censor("Some very sad, bad and mad text."));
+censor.addCensoredWord("gloomy");
+console.log(censor.getCensoredWords());
+console.log(censor.censor("A very gloomy day."));
+console.log(censor.censor("Yesterday is one of my bad days!!"));
+console.info([datamodel]);
+console.log([datamodel]);
+console.error([datamodel]);
+console.warn([datamodel]);
+console.dir({name:"harishma",role:"manager"});
